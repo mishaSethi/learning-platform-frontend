@@ -1,16 +1,61 @@
-# React + Vite
+# Himalayan & Skies – Frontend
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+A Himalaya-themed learning platform: explore peaks, treks and climbers, take the quiz and manage your trekking profile.
 
-Currently, two official plugins are available:
+**Live site:** https://learning-platform-frontend-six.vercel.app
+**Backend repo:** https://github.com/mishaSethi/learning-platform
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Features
 
-## React Compiler
+- Sign up, log in with email 2FA, forgot / reset password
+- Dashboard: About the Himalayas, Highest Peaks, Popular Treks, Legendary Climbers, Trekking Tips
+- Himalaya quiz with score and rank
+- Profile with photo and trekking details
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Tech stack
 
-## Expanding the Oxlint configuration
+React 19 · Vite · react-icons · Oxlint
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+## Run locally
+
+Requires Node.js 22+ and the backend running on `http://localhost:8080`.
+
+```bash
+npm install
+npm run dev      # http://localhost:5173
+```
+
+| Command | What it does |
+|---|---|
+| `npm run dev` | Start the dev server |
+| `npm run build` | Production build into `dist/` |
+| `npm run lint` | Check the code with Oxlint |
+
+## Configuration
+
+| Variable | Description |
+|---|---|
+| `VITE_API_URL` | Backend URL. Locally set in `.env.development`; in production set in Vercel. |
+
+`VITE_API_URL` is baked in at build time, so changing it on Vercel needs a redeploy.
+
+## Project structure
+
+```
+src/
+  api.js        all calls to the backend
+  App.jsx       switches between pages
+  pages/        Welcome, Login, Signup, Dashboard, Quiz, Profile, ...
+  components/   shared UI (AuthLayout, PasswordInput, Avatar, ...)
+  data/         Himalaya content and photo credits
+public/         photos, video and favicon
+```
+
+## CI/CD
+
+- **GitHub Actions** runs lint and build on every push and pull request to `main`.
+- **Vercel** deploys automatically on every push to `main`.
+
+## Credits
+
+Photos and video are from Wikimedia Commons under free licences (CC BY, CC BY-SA, public domain). Each one is credited next to where it appears; details are in `src/data/photos.js`.
