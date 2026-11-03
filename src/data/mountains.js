@@ -136,6 +136,153 @@ export const HIMALAYA_TOPICS = [
       "Ask before photographing people or the inside of monasteries.",
     ],
   },
+  {
+    id: "survey",
+    emoji: "📏",
+    title: "Measuring Everest",
+    summary: "How a team of surveyors with telescopes found the highest point on Earth.",
+    stats: [
+      { label: "Found to be highest", value: "1852 (as \"Peak XV\")" },
+      { label: "First height", value: "29,002 ft (≈8,840 m)" },
+      { label: "Height today", value: "8,848.86 m (2020)" },
+    ],
+    paragraphs: [
+      "In the 1800s the Great Trigonometrical Survey of India measured the whole subcontinent using huge brass instruments called theodolites, carried by hand across hundreds of kilometres.",
+      "Foreigners were not allowed into Nepal or Tibet, so the surveyors measured the peaks from more than 150 km away in India. Their calculations, worked out by mathematician Radhanath Sikdar, showed that a mountain labelled \"Peak XV\" was the highest in the world.",
+      "In 1856 its height was announced as 29,002 feet. In 1865 it was named after Sir George Everest, a former Surveyor General - even though he had never seen it. Later surveys refined the height to 8,848 m in 1955 and to 8,848.86 m in 2020.",
+    ],
+    highlights: [
+      "Surveyors measured Everest from India, over 150 km away.",
+      "Peak XV became \"Mount Everest\" in 1865.",
+      "GPS and radar on the summit were used for the 2020 measurement.",
+    ],
+  },
+  {
+    id: "golden-age",
+    emoji: "🧗",
+    title: "The Golden Age of Climbing",
+    summary: "In just 14 years, all fourteen 8,000-metre peaks were climbed for the first time.",
+    stats: [
+      { label: "First 8,000 m peak", value: "Annapurna I, 1950" },
+      { label: "Everest", value: "1953" },
+      { label: "Last of the 14", value: "Shishapangma, 1964" },
+    ],
+    paragraphs: [
+      "Nepal opened its borders to foreign climbers in 1949. The very next year, a French team led by Maurice Herzog climbed Annapurna I - the first 8,000-metre peak ever climbed.",
+      "What followed is called the golden age of Himalayan climbing. Everest and Nanga Parbat were climbed in 1953, K2 and Cho Oyu in 1954, Kangchenjunga and Makalu in 1955, and almost every year brought another giant.",
+      "Teams came from Britain, Italy, Austria, Switzerland, Japan, France, the USA and China, and nearly every expedition relied on the skill and strength of Sherpa and other local climbers. The era ended in 1964 with the ascent of Shishapangma in Tibet.",
+    ],
+    highlights: [
+      "1950: Annapurna I - the first 8,000 m summit.",
+      "1956 alone saw first ascents of Lhotse, Manaslu and Gasherbrum II.",
+      "Later climbers searched for harder routes, winter ascents and climbs without oxygen.",
+    ],
+  },
+  {
+    id: "parks",
+    emoji: "🏞️",
+    title: "National Parks & World Heritage",
+    summary: "Protected areas that guard Himalayan wildlife, glaciers and cultures.",
+    stats: [
+      { label: "Sagarmatha NP (Nepal)", value: "UNESCO since 1979" },
+      { label: "Nanda Devi & Valley of Flowers", value: "UNESCO 1988 / 2005" },
+      { label: "Khangchendzonga NP", value: "India's first mixed site, 2016" },
+    ],
+    paragraphs: [
+      "Sagarmatha National Park protects the Everest region and the Sherpa homeland of the Khumbu. It was one of the first natural World Heritage Sites in Asia.",
+      "In India, the Nanda Devi and Valley of Flowers National Parks in Uttarakhand and the Great Himalayan National Park in Himachal Pradesh are World Heritage Sites for their rare plants and wildlife.",
+      "Khangchendzonga National Park in Sikkim became India's first \"mixed\" World Heritage Site in 2016 - recognised for both its nature and its cultural and sacred importance.",
+    ],
+    highlights: [
+      "Most parks charge an entry fee that helps fund conservation.",
+      "Hemis National Park in Ladakh is famous for snow leopards.",
+      "Stay on trails and never feed wild animals.",
+    ],
+  },
+  {
+    id: "hazards",
+    emoji: "⚠️",
+    title: "Earthquakes, Avalanches & Floods",
+    summary: "A young, rising range - beautiful, but also one of the most hazardous places on Earth.",
+    stats: [
+      { label: "Gorkha earthquake, Nepal", value: "2015, magnitude 7.8" },
+      { label: "Kedarnath floods", value: "2013" },
+      { label: "Big risk growing", value: "Glacial lake floods" },
+    ],
+    paragraphs: [
+      "Because India is still pushing into Asia, strain builds up in the rocks and is released in earthquakes. The 2015 Gorkha earthquake killed around 9,000 people in Nepal and triggered deadly avalanches on Everest and in the Langtang valley.",
+      "Heavy monsoon rain causes landslides and flash floods. In 2013, extreme rain and a burst glacial lake devastated Kedarnath in Uttarakhand, and in 2021 a huge rock-and-ice avalanche in Chamoli swept down the Rishiganga valley.",
+      "As glaciers melt, lakes form behind loose walls of rock and ice. If one bursts, it can send a wall of water down a valley - as happened at South Lhonak Lake in Sikkim in 2023.",
+    ],
+    highlights: [
+      "Check weather and road news daily during the monsoon.",
+      "Never camp on dry riverbeds or directly below steep slopes.",
+      "Follow your guide's advice - local knowledge saves lives.",
+    ],
+  },
+  {
+    id: "festivals",
+    emoji: "🎉",
+    title: "Monasteries & Festivals",
+    summary: "Masked dances, butter lamps and New Year celebrations high in the mountains.",
+    stats: [
+      { label: "Mani Rimdu (Tengboche)", value: "Oct–Nov" },
+      { label: "Hemis Festival (Ladakh)", value: "Jun–Jul" },
+      { label: "Losar (Tibetan New Year)", value: "Feb–Mar" },
+    ],
+    paragraphs: [
+      "Buddhist monasteries, called gompas, are the heart of many mountain villages. Monks perform prayers, chanting and colourful masked dances called cham.",
+      "At Tengboche Monastery in the Everest region, the Mani Rimdu festival brings days of dances that celebrate the victory of Buddhism over evil spirits. In Ladakh, the Hemis Festival honours Guru Padmasambhava, who brought Buddhism to Tibet.",
+      "In Nepal, the big Hindu festivals of Dashain and Tihar fall in October and November - the main trekking season - so trekkers often see villages decorated with flowers and lights.",
+    ],
+    highlights: [
+      "Visitors are usually welcome at festivals - dress modestly and stay quiet during prayers.",
+      "Spin prayer wheels clockwise.",
+      "Remove your shoes and hat before entering a prayer hall.",
+    ],
+  },
+  {
+    id: "food",
+    emoji: "🍲",
+    title: "Food on the Trail",
+    summary: "Dal bhat, momos, butter tea and yak cheese - the fuel of the mountains.",
+    stats: [
+      { label: "Trekkers' favourite", value: "Dal bhat (lentils & rice)" },
+      { label: "Popular snack", value: "Momos (dumplings)" },
+      { label: "Traditional drink", value: "Tibetan butter tea" },
+    ],
+    paragraphs: [
+      "Dal bhat - lentil soup with rice, vegetable curry and pickle - is eaten twice a day by many Nepalis. Lodges usually offer free second helpings, giving rise to the saying \"Dal bhat power, 24 hour!\"",
+      "In higher, Tibetan-influenced areas you will find momos (steamed dumplings), thukpa (noodle soup), tsampa (roasted barley flour) and salty butter tea, which helps keep people warm. Yak cheese is made in places such as Kyanjin Gompa in Langtang.",
+      "Almost everything above the road is carried up by porters or animals, so prices rise the higher you go. Many trekkers stay vegetarian on the trail, because meat may have been carried for days without a fridge.",
+    ],
+    highlights: [
+      "Eat plenty of carbohydrates - your body needs extra energy at altitude.",
+      "Hot garlic soup is a trail favourite at high lodges.",
+      "Avoid alcohol until you are back down at lower altitude.",
+    ],
+  },
+  {
+    id: "gateways",
+    emoji: "✈️",
+    title: "Gateways to the Mountains",
+    summary: "The towns and airstrips where most Himalayan adventures begin.",
+    stats: [
+      { label: "Nepal", value: "Kathmandu, Pokhara, Lukla" },
+      { label: "India", value: "Leh, Manali, Dehradun, Gangtok" },
+      { label: "Leh airport", value: "≈3,256 m above sea level" },
+    ],
+    paragraphs: [
+      "Most Everest treks start with a short flight from Kathmandu to Lukla, whose tiny runway is only about 500 m long and slopes steeply uphill into the mountainside. Flights are often delayed by cloud, so smart trekkers keep a spare day or two.",
+      "Pokhara, beside Phewa Lake, is the base for the Annapurna region, while Langtang and Manaslu are reached by road from Kathmandu.",
+      "In India, Leh is the gateway to Ladakh, Manali to Himachal Pradesh, Dehradun and Rishikesh to Uttarakhand, and Gangtok or Yuksom to Sikkim. Flying straight into Leh means arriving at high altitude, so the first days there should be spent resting.",
+    ],
+    highlights: [
+      "Keep buffer days for weather delays on mountain flights.",
+      "Rest for at least a day or two after flying into Leh.",
+      "Mountain roads can close after heavy rain or snow.",
+    ],
+  },
 ];
 
 export const HIGHEST_PEAKS = [
@@ -222,6 +369,39 @@ export const HIGHEST_PEAKS = [
       "It is notorious for avalanches and has historically had one of the highest fatality rates of any major peak. The trails around it, though, are among the most popular treks in the world.",
     ],
   },
+  {
+    rank: 11, name: "Gasherbrum I", height: 8080, range: "Karakoram", location: "Pakistan / China",
+    firstAscent: "1958 - Pete Schoening & Andy Kauffman",
+    paragraphs: [
+      "Gasherbrum I is also called Hidden Peak, because it is tucked away behind other mountains and can hardly be seen from the Baltoro Glacier approach.",
+      "It was first climbed in 1958 by an American expedition. In 1975 Reinhold Messner and Peter Habeler climbed it in just three days in pure alpine style - a small, fast team with no fixed camps - which changed how big mountains were climbed.",
+    ],
+  },
+  {
+    rank: 12, name: "Broad Peak", height: 8051, range: "Karakoram", location: "Pakistan / China",
+    firstAscent: "1957 - Hermann Buhl, Kurt Diemberger, Marcus Schmuck & Fritz Wintersteller",
+    paragraphs: [
+      "Broad Peak is named after its huge, wide summit ridge, which is more than 1.5 km long. It stands right next to K2 above the Baltoro Glacier.",
+      "The Austrian first-ascent team climbed it without bottled oxygen or high-altitude porters - a bold style that was far ahead of its time.",
+      "Its long summit ridge catches out many climbers, who reach the lower fore-summit and mistake it for the real top.",
+    ],
+  },
+  {
+    rank: 13, name: "Gasherbrum II", height: 8035, range: "Karakoram", location: "Pakistan / China",
+    firstAscent: "1956 - Fritz Moravec, Josef Larch & Hans Willenpart",
+    paragraphs: [
+      "Gasherbrum II is a neat snowy pyramid in the Gasherbrum group. Its standard route is considered one of the less technical 8,000-metre climbs, so it is popular with climbers attempting their first Karakoram giant.",
+      "In 2011 Simone Moro, Denis Urubko and Cory Richards made the first winter ascent - the first winter ascent of any 8,000-metre peak in the Karakoram.",
+    ],
+  },
+  {
+    rank: 14, name: "Shishapangma", height: 8027, range: "Jugal Himal", location: "China (Tibet)",
+    firstAscent: "1964 - Chinese expedition led by Xu Jing",
+    paragraphs: [
+      "Shishapangma is the lowest of the fourteen 8,000-metre peaks and the only one that lies entirely inside China.",
+      "Because Tibet was closed to foreigners for many years, it was the last of the 8,000-metre peaks to be climbed - by a ten-member Chinese team in 1964.",
+    ],
+  },
 ];
 
 export const POPULAR_TREKS = [
@@ -302,9 +482,73 @@ export const POPULAR_TREKS = [
     ],
     highlights: ["Snowy forest campsites", "Juda ka Talab lake", "Sunrise summit panorama"],
   },
+  {
+    name: "Gokyo Lakes", region: "Khumbu, Nepal", maxAltitude: "5,357 m (Gokyo Ri)",
+    duration: "12–14 days", difficulty: "Hard", bestSeason: "Mar–May, Sep–Nov",
+    description: "Turquoise glacial lakes and one of the finest viewpoints in the Everest region.",
+    paragraphs: [
+      "A quieter alternative to the classic Everest Base Camp route, this trek leaves the main trail above Namche Bazaar and heads up the Dudh Kosi valley to a chain of brilliant turquoise lakes.",
+      "The lakes sit beside the Ngozumpa Glacier, one of the longest glaciers in the Himalayas, and are protected as a wetland of international importance.",
+      "From the summit of Gokyo Ri you can see four 8,000-metre peaks at once: Everest, Lhotse, Makalu and Cho Oyu. Strong trekkers can link to Everest Base Camp over the high Cho La pass.",
+    ],
+    highlights: ["Turquoise Gokyo lakes", "Four 8,000 m peaks from Gokyo Ri", "Ngozumpa Glacier"],
+  },
+  {
+    name: "Manaslu Circuit", region: "Gorkha, Nepal", maxAltitude: "≈5,106 m (Larkya La)",
+    duration: "14–18 days", difficulty: "Hard", bestSeason: "Mar–May, Sep–Nov",
+    description: "A remote loop around the world's eighth-highest mountain, through Tibetan-style villages.",
+    paragraphs: [
+      "The trail follows the deep Budhi Gandaki gorge, then climbs into high villages such as Samagaon and Samdo, where the culture is strongly Tibetan Buddhist.",
+      "Manaslu is a restricted area: trekkers need a special permit, must travel with a licensed guide and usually need at least two people in the group. That keeps it much quieter than the Annapurna Circuit.",
+      "The high point is the Larkya La pass, crossed early in the morning, before the trail drops down to join the Annapurna Circuit near Dharapani.",
+    ],
+    highlights: ["Budhi Gandaki gorge", "Samagaon and Samdo villages", "Crossing Larkya La"],
+  },
+  {
+    name: "Langtang Valley", region: "Langtang, Nepal", maxAltitude: "≈4,773 m (Kyanjin Ri)",
+    duration: "7–10 days", difficulty: "Moderate", bestSeason: "Mar–May, Oct–Nov",
+    description: "A short, beautiful valley trek close to Kathmandu, ending among glaciers at Kyanjin Gompa.",
+    paragraphs: [
+      "The trek starts at Syabrubesi, a day's drive from Kathmandu, so it needs no flights - ideal when time is short.",
+      "The trail climbs through forests of oak and rhododendron, home to red pandas, into Langtang National Park and the villages of the Tamang people.",
+      "Langtang village was destroyed by a huge landslide in the 2015 earthquake. It has since been rebuilt, and trekking here directly supports the families who live in the valley.",
+    ],
+    highlights: ["Kyanjin Gompa monastery", "Sunrise from Kyanjin Ri", "Tamang villages and culture"],
+  },
+  {
+    name: "Kashmir Great Lakes", region: "Jammu & Kashmir, India", maxAltitude: "≈4,200 m (Gadsar Pass)",
+    duration: "7–8 days", difficulty: "Moderate", bestSeason: "Jul–Sep",
+    description: "High passes, wide meadows and a string of brilliant alpine lakes.",
+    paragraphs: [
+      "Starting near Sonamarg and finishing at Naranag, the trek crosses green meadows where shepherds graze their flocks in summer.",
+      "Almost every day brings a new lake: Vishansar, Kishansar, Gadsar, Satsar and finally the twin lakes of Gangabal and Nundkol below Mount Harmukh.",
+      "It is often called one of the most beautiful treks in India - but it is long, with several passes, so a good level of fitness helps.",
+    ],
+    highlights: ["Vishansar and Kishansar twin lakes", "Gadsar Pass views", "Gangabal below Mount Harmukh"],
+  },
+  {
+    name: "Goechala", region: "Sikkim, India", maxAltitude: "≈4,600 m (Viewpoint 1)",
+    duration: "9–11 days", difficulty: "Hard", bestSeason: "Apr–May, Oct–Nov",
+    description: "Walk to the foot of Kangchenjunga, the third-highest mountain in the world.",
+    paragraphs: [
+      "The trek starts at Yuksom, Sikkim's first capital, and climbs through rhododendron forests inside Khangchendzonga National Park, a UNESCO World Heritage Site.",
+      "From Dzongri, trekkers get a sweeping view of the whole Kangchenjunga massif, and Samiti Lake reflects the sacred peak of Pandim.",
+      "The final pre-dawn climb to the Goechala viewpoint brings a face-to-face sunrise on the east face of Kangchenjunga.",
+    ],
+    highlights: ["Sunrise from Dzongri top", "Samiti Lake", "Kangchenjunga at dawn"],
+  },
 ];
 
 export const CLIMBERS = [
+  {
+    name: "George Mallory & Andrew Irvine", country: "United Kingdom", year: "1924",
+    knownFor: "Vanished high on Everest - did they reach the top?",
+    paragraphs: [
+      "On 8 June 1924, Mallory and Irvine were last seen climbing high on Everest's north-east ridge before clouds hid them. They never returned.",
+      "Mallory's body was found in 1999, and remains of Irvine were found in 2024, but nobody knows whether they reached the summit 29 years before Hillary and Tenzing.",
+      "Asked why he wanted to climb Everest, Mallory is said to have replied: \"Because it's there.\"",
+    ],
+  },
   {
     name: "Tenzing Norgay & Edmund Hillary", country: "Nepal / India & New Zealand", year: "1953",
     knownFor: "First ascent of Mount Everest",
@@ -372,6 +616,74 @@ export const CLIMBERS = [
       "She has since climbed the highest peaks on several continents and was awarded the Padma Shri.",
     ],
   },
+  {
+    name: "Nawang Gombu & Avtar Singh Cheema", country: "India", year: "1965",
+    knownFor: "First Indian on Everest; first person to climb it twice",
+    paragraphs: [
+      "On 20 May 1965, Avtar Singh Cheema became the first Indian to stand on top of Everest, together with Nawang Gombu, a Sherpa nephew of Tenzing Norgay.",
+      "Gombu had already summited in 1963 with an American team, which made him the first person in the world to climb Everest twice.",
+      "Their expedition, led by Captain M. S. Kohli, put nine climbers on the summit - a record that stood for 17 years.",
+    ],
+  },
+  {
+    name: "Jerzy Kukuczka", country: "Poland", year: "1979–1987",
+    knownFor: "All 14 eight-thousanders, many by new routes or in winter",
+    paragraphs: [
+      "Kukuczka became the second person to climb all fourteen 8,000-metre peaks, finishing in 1987, less than a year after Reinhold Messner.",
+      "He did it in under eight years, opening ten new routes and making four of the climbs in the harsh Himalayan winter.",
+      "He died in 1989 attempting the huge south face of Lhotse, and is remembered as one of the greatest Polish 'Ice Warriors'.",
+    ],
+  },
+  {
+    name: "Wanda Rutkiewicz", country: "Poland", year: "1978–1992",
+    knownFor: "First woman to climb K2",
+    paragraphs: [
+      "In 1978 Wanda Rutkiewicz became the first European woman to reach the summit of Everest.",
+      "In 1986 she became the first woman to climb K2 - and to come back down alive - without bottled oxygen.",
+      "She climbed eight of the fourteen 8,000-metre peaks before disappearing on Kangchenjunga in 1992.",
+    ],
+  },
+  {
+    name: "Ang Rita Sherpa", country: "Nepal", year: "1983–1996",
+    knownFor: "\"Snow Leopard\" - 10 Everest ascents without bottled oxygen",
+    paragraphs: [
+      "Nicknamed the Snow Leopard, Ang Rita Sherpa reached the summit of Everest ten times between 1983 and 1996 - every time without bottled oxygen.",
+      "That record without supplementary oxygen has never been beaten, and it showed the world the extraordinary strength of Sherpa climbers.",
+    ],
+  },
+  {
+    name: "Santosh Yadav", country: "India", year: "1992–1993",
+    knownFor: "First woman to climb Everest twice",
+    paragraphs: [
+      "Santosh Yadav reached the summit of Everest in May 1992, and again just one year later in May 1993, becoming the first woman in the world to climb it twice.",
+      "During the 1992 climb she shared her oxygen with a struggling climber, a story often told as an example of teamwork on the mountain. She was awarded the Padma Shri.",
+    ],
+  },
+  {
+    name: "Apa Sherpa", country: "Nepal", year: "1990–2011",
+    knownFor: "21 Everest ascents - long the world record",
+    paragraphs: [
+      "Apa Sherpa grew up in the Khumbu region and began carrying loads for expeditions as a boy to support his family.",
+      "Between 1990 and 2011 he reached the summit of Everest 21 times, a world record for many years.",
+      "He later started a foundation to improve education in the Khumbu, so that young Sherpas would have choices beyond risky mountain work.",
+    ],
+  },
+  {
+    name: "Edurne Pasaban", country: "Spain", year: "2001–2010",
+    knownFor: "First woman widely recognised to climb all 14 eight-thousanders",
+    paragraphs: [
+      "Edurne Pasaban climbed her first 8,000-metre peak, Everest, in 2001.",
+      "In May 2010 she reached the summit of Shishapangma, completing all fourteen 8,000-metre peaks. She is widely recognised as the first woman to do so.",
+    ],
+  },
+  {
+    name: "Kristin Harila & Tenjen Sherpa", country: "Norway & Nepal", year: "2023",
+    knownFor: "All 14 eight-thousanders in a record 92 days",
+    paragraphs: [
+      "In 2023 Norwegian climber Kristin Harila and her Nepali climbing partner Tenjen (Lama) Sherpa climbed all fourteen 8,000-metre peaks in just 92 days, finishing on K2 on 27 July.",
+      "They beat the previous record of about six months, set by Nims Purja in 2019. Sadly, Tenjen died in an avalanche on Shishapangma later that year.",
+    ],
+  },
 ];
 
 export const TREKKING_TIPS = [
@@ -405,6 +717,62 @@ export const TREKKING_TIPS = [
       "Most national parks and conservation areas need a permit - check the latest rules before you go.",
       "Nepal now requires most foreign trekkers to hire a licensed guide.",
       "Always tell someone your route and expected return date.",
+    ],
+  },
+  {
+    title: "Getting fit",
+    points: [
+      "Start training 6–8 weeks before your trek: walking, running, cycling or swimming 3–4 times a week.",
+      "Climb stairs or hills with a loaded backpack to train your legs for long uphill days.",
+      "On the trail, walk slowly and steadily - as the Nepalis say, \"bistari, bistari\" (slowly, slowly).",
+    ],
+  },
+  {
+    title: "Food & water",
+    points: [
+      "Drink about 3–4 litres of water a day; at altitude you lose a lot of water just by breathing.",
+      "Never drink untreated stream water - filter it, boil it or use purification tablets.",
+      "Eat well even if you are not hungry; your body burns far more energy in the mountains.",
+    ],
+  },
+  {
+    title: "Staying safe",
+    points: [
+      "Buy travel insurance that covers trekking at high altitude and helicopter rescue.",
+      "Start each day early - mountain weather often turns cloudy, windy or stormy in the afternoon.",
+      "Decide on a turn-around time for summit or pass days, and stick to it.",
+    ],
+  },
+  {
+    title: "Respect local culture",
+    points: [
+      "Greet people with \"Namaste\" in Nepal and India, or \"Julley\" in Ladakh.",
+      "Dress modestly, and remove shoes and hats before entering monasteries or temples.",
+      "Pass stupas, mani walls and prayer wheels on your right (walking clockwise).",
+    ],
+  },
+  {
+    title: "Leave no trace",
+    points: [
+      "Carry all your rubbish back down - there is no rubbish collection on the trail.",
+      "Refill a bottle with filtered water instead of buying plastic bottles.",
+      "When yaks or mules pass, step to the mountain side of the trail, never the drop side.",
+    ],
+  },
+  {
+    title: "Gear in the cold",
+    points: [
+      "Cold drains batteries fast - keep phones and power banks in an inside pocket or your sleeping bag.",
+      "Sleep with your water bottle and filter so they don't freeze overnight.",
+      "Always wear sunglasses on snow; bright light at altitude can cause painful snow blindness.",
+    ],
+  },
+  {
+    title: "Money & phone signal",
+    points: [
+      "Carry enough cash in local currency - ATMs are rare in the mountains and cards are often not accepted.",
+      "Expect to pay extra for hot showers, Wi-Fi and phone charging at high lodges.",
+      "Prepaid SIM cards from other states often don't work in Jammu & Kashmir and Ladakh - use a postpaid connection there.",
     ],
   },
 ];

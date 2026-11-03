@@ -30,6 +30,16 @@ export const TREK_PHOTOS = {
     "Rohit Sharma, edited by UnpetitproleX", "CC BY-SA 4.0", BY_SA("4.0"), "Valley_of_flowers_national_park,_Uttarakhand,_India_03_(edit).jpg"),
   "Kedarkantha": photo("trek-kedarkantha", "Orange tents at a Kedarkantha campsite at sunset",
     "AmxxmA", "CC BY-SA 4.0", BY_SA("4.0"), "Kedarkantha_camps_in_heaven.jpg"),
+  "Gokyo Lakes": photo("trek-gokyo", "A turquoise Gokyo lake beside the grey Ngozumpa Glacier",
+    "Vyacheslav Argenberg", "CC BY 4.0", BY("4.0"), "Gokyo_Lake,_Nepal,_Himalayas.jpg"),
+  "Manaslu Circuit": photo("trek-manaslu", "The summit of Manaslu seen from Samdo village",
+    "Hendrikz", "CC BY-SA 4.0", BY_SA("4.0"), "Gipfel_des_Manaslu_von_Samdo_aus.jpg"),
+  "Langtang Valley": photo("trek-langtang", "Snowy Gangchempo peak above Kyanjin Gompa in the Langtang valley",
+    "Bijay Chaurasia", "CC BY-SA 4.0", BY_SA("4.0"), "Mt._Gangchempo_6387_m-_Kyanjin_Gompa_Lantang_Valley-IMG_2731.jpg"),
+  "Kashmir Great Lakes": photo("trek-kgl", "The twin lakes of Gangabal and Nundkol in green Kashmir meadows",
+    "Rohit Sharma", "CC BY-SA 4.0", BY_SA("4.0"), "Nundkol_and_Gangabal_Lakes_of_Kashmir.jpg"),
+  "Goechala": photo("trek-goechala", "The Kangchenjunga massif seen from Dzongri top",
+    "Narayan Jambunathan", "CC BY 3.0", BY("3.0"), "Kanchenjunga_Massif_From_Dzongri_Top_(148146457).jpeg"),
 };
 
 export const PEAK_PHOTOS = {
@@ -53,6 +63,14 @@ export const PEAK_PHOTOS = {
     "Tahsin Anwar Ali", "CC BY-SA 3.0", BY_SA("3.0"), "Nanga_Parbat_The_Killer_Mountain.jpg"),
   "Annapurna I": photo("peak-annapurna", "A climber silhouetted below the south face of Annapurna I",
     "KarimRi", "Public domain", null, "Annapurna_I,_south_face.jpg"),
+  "Gasherbrum I": photo("peak-gasherbrum-i", "The icy south-west face of Gasherbrum I above a glacier",
+    "MustafaAldahabi", "CC BY-SA 4.0", BY_SA("4.0"), "Gasherbrum_I_SW.jpg"),
+  "Broad Peak": photo("peak-broad-peak", "The wide snowy summit ridge of Broad Peak",
+    "Svy123", "CC BY 3.0", BY("3.0"), "Broad_Peak_in_July_2006.jpg"),
+  "Gasherbrum II": photo("peak-gasherbrum-ii", "Climbers at a camp below the snowy slopes of Gasherbrum II",
+    "Olaf Rieck", "Public domain", null, "Gasherbrum2.jpg"),
+  "Shishapangma": photo("peak-shishapangma", "Shishapangma rising above the snowy Tibetan plateau",
+    "Hiroki Ogawa", "CC BY 3.0", BY("3.0"), "8,013m_Shishapangma_Tibet_China_西藏_希夏邦马峰_-_panoramio.jpg"),
 };
 
 // "Life on the trail" gallery on the overview page

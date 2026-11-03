@@ -27,8 +27,11 @@
 }
 
 .sidebar-brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
   margin: 0 8px 32px;
-  font-size: 20px;
+  font-size: 18px;
   font-weight: 700;
 }
 
@@ -1166,7 +1169,7 @@
   .sidebar-brand {
     grid-area: brand;
     margin: 0;
-    font-size: 18px;
+    font-size: 17px;
   }
 
   .sidebar-nav {

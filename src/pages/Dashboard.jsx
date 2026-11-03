@@ -18,6 +18,7 @@ import {
   FiX,
 } from "react-icons/fi";
 import { getAvatarUrl, getMe } from "../api";
+import logoMark from "../assets/logo-mark.png";
 import posterImg from "../assets/everest-trek-poster.jpg";
 import Avatar from "../components/Avatar";
 import {
@@ -112,7 +113,10 @@ export default function Dashboard({ onLogout }) {
   return (
     <div className="dashboard">
       <aside className="sidebar">
-        <div className="sidebar-brand">🏔️ Himalayan &amp; Skies</div>
+        <div className="sidebar-brand">
+          <img className="brand-mark" src={logoMark} alt="" />
+          Himalayan &amp; Skies
+        </div>
 
         <button
           type="button"
@@ -658,7 +662,7 @@ function Peaks({ onOpen }) {
     <>
       <SectionHeader
         title="Highest Peaks"
-        intro="The ten highest mountains on Earth - all over 8,000 m, and all in the Himalaya or the neighbouring Karakoram range. Tap a peak to learn its story."
+        intro="All fourteen mountains on Earth that rise above 8,000 m - every one of them in the Himalaya or the neighbouring Karakoram range. Tap a peak to learn its story."
       />
       <div className="card-grid">
         {HIGHEST_PEAKS.map((peak) => (

@@ -1,6 +1,9 @@
+import logo from "../assets/logo.png";
+
 export default function Welcome({ onGetStarted, onLogin }) {
   return (
     <div className="welcome">
+      <img className="welcome-logo" src={logo} alt="Himalayan & Skies" />
       <span className="badge">🏔️ Start your journey</span>
       <h1>
         Welcome to <span className="highlight">Himalayan &amp; Skies</span>

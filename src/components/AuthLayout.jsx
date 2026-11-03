@@ -1,4 +1,5 @@
 import { useState } from "react";
+import logoMark from "../assets/logo-mark.png";
 import posterImg from "../assets/everest-trek-poster.jpg";
 import "./AuthLayout.css";
 
@@ -37,10 +38,7 @@ export default function AuthLayout({ children }) {
         <div className="auth-media-shade" />
 
         <div className="auth-brand">
-          <svg width="28" height="28" viewBox="0 0 24 24" aria-hidden="true">
-            <path d="M2 20 L9 8 L13 14 L16 10 L22 20 Z" fill="#ffffff" />
-            <path d="M9 8 L11 11.5 L10 12 L8.6 10.6 Z" fill="#2f6b4f" />
-          </svg>
+          <img className="brand-mark" src={logoMark} alt="" />
           Himalayan &amp; Skies
         </div>
 
