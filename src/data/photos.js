@@ -94,3 +94,11 @@ export const TRAIL_PHOTOS = [
     "Balachandran Chandrasekharan", "CC BY-SA 3.0", BY_SA("3.0"), "Yak_at_markha_valley.jpg",
     "Yak country, Ladakh"),
 ];
+
+export const TREK_GALLERIES = {
+  "Everest Base Camp": [
+    TRAIL_PHOTOS[0],
+    TRAIL_PHOTOS[1],
+    PEAK_PHOTOS["Mount Everest"],
+  ],
+};

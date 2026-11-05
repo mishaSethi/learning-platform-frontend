@@ -686,6 +686,24 @@
   font-size: 17px;
 }
 
+/* Trek photos on the detail page. Each photo is a button that opens the viewer */
+.detail-gallery {
+  margin: 12px 0 24px;
+}
+
+.detail-gallery h2 {
+  margin: 0 0 12px;
+  font-size: 20px;
+}
+
+.detail-gallery .gallery-item {
+  display: block;
+  width: 100%;
+  padding: 0;
+  border: none;
+  cursor: zoom-in;
+}
+
 /* "Book this trek" box at the end of a trek page */
 .detail-book {
   display: flex;

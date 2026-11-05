@@ -29,7 +29,13 @@ import {
   QUICK_FACTS,
   TREKKING_TIPS,
 } from "../data/mountains";
-import { PEAK_PHOTOS, TRAIL_PHOTOS, TREK_PHOTOS } from "../data/photos";
+import {
+  PEAK_PHOTOS,
+  TRAIL_PHOTOS,
+  TREK_GALLERIES,
+  TREK_PHOTOS,
+} from "../data/photos";
+import ImageViewer from "../components/ImageViewer";
 import Profile from "./Profile";
 import Quiz from "./Quiz";
 import "./Dashboard.css";
@@ -46,7 +52,11 @@ const SECTIONS = [
 ];
 
 // Treks shown on the overview page, one for each level of difficulty
-const FEATURED_TREKS = ["Everest Base Camp", "Valley of Flowers", "Kedarkantha"];
+const FEATURED_TREKS = [
+  "Everest Base Camp",
+  "Valley of Flowers",
+  "Kedarkantha",
+];
 
 // Background of the "Book your trek" banner at the bottom of the overview
 const CTA_PHOTO = PEAK_PHOTOS["Kangchenjunga"];
@@ -269,6 +279,9 @@ function InfoCard({
 
 // item: { kicker, title, subtitle, photo, bookable, stats: [{label, value}], paragraphs: [], highlights: [] }
 function DetailView({ item, backLabel, onBack, onBook }) {
+  // Which gallery photo is open full screen, or null when the viewer is closed
+  const [viewerIndex, setViewerIndex] = useState(null);
+
   return (
     <article className="detail">
       <button type="button" className="back-button" onClick={onBack}>
@@ -315,6 +328,26 @@ function DetailView({ item, backLabel, onBack, onBook }) {
         ))}
       </div>
 
+      {item.gallery?.length > 0 && (
+        <section className="detail-gallery">
+          <h2>Photos of {item.title}</h2>
+          <div className="gallery">
+            {item.gallery.map((photo, index) => (
+              <button
+                key={photo.src}
+                type="button"
+                className="gallery-item"
+                aria-label={`Open photo: ${photo.alt}`}
+                onClick={() => setViewerIndex(index)}
+              >
+                <img src={photo.src} alt={photo.alt} loading="lazy" />
+                <PhotoCredit credit={photo.credit} links={false} />
+              </button>
+            ))}
+          </div>
+        </section>
+      )}
+
       {item.highlights?.length > 0 && (
         <section className="detail-highlights">
           <h2>Highlights</h2>
@@ -336,6 +369,14 @@ function DetailView({ item, backLabel, onBack, onBook }) {
             Book this trek
           </button>
         </section>
+      )}
+
+      {viewerIndex !== null && (
+        <ImageViewer
+          photos={item.gallery}
+          startIndex={viewerIndex}
+          onClose={() => setViewerIndex(null)}
+        />
       )}
     </article>
   );
@@ -406,6 +447,7 @@ function trekDetail(trek) {
     title: trek.name,
     subtitle: trek.description,
     photo: TREK_PHOTOS[trek.name],
+    gallery: [TREK_PHOTOS[trek.name], ...(TREK_GALLERIES[trek.name] ?? [])],
     bookable: true,
     stats: [
       { label: "Max altitude", value: trek.maxAltitude },
