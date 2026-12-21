@@ -106,7 +106,9 @@ export function updateProfileDetails(details) {
   return request(
     "/api/me/details",
     { method: "PUT", body: JSON.stringify(details) },
-    { 400: "Some details aren't valid - please check the highlighted rules and try again." },
+    {
+      400: "Some details aren't valid - please check the highlighted rules and try again.",
+    },
   );
 }
 
@@ -138,4 +140,16 @@ export async function getAvatarUrl() {
     return null;
   }
   return URL.createObjectURL(await response.blob());
+}
+
+export function createBooking(booking) {
+  return request(
+    "/api/bookings",
+    { method: "POST", body: JSON.stringify(booking) },
+    { 400: "Please check the booking details and try again." },
+  );
+}
+
+export function getMyBookings() {
+  return request("/api/bookings");
 }

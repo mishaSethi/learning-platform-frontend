@@ -15,12 +15,12 @@ import {
   FiMapPin,
   FiTrendingUp,
   FiUser,
-  FiX,
 } from "react-icons/fi";
 import { getAvatarUrl, getMe } from "../api";
 import logoMark from "../assets/logo-mark.png";
 import posterImg from "../assets/everest-trek-poster.jpg";
 import Avatar from "../components/Avatar";
+import BookingForm from "../components/BookingForm";
 import {
   CLIMBERS,
   HIGHEST_PEAKS,
@@ -71,7 +71,7 @@ export default function Dashboard({ onLogout }) {
   const [detail, setDetail] = useState(null);
   // Temporary address of the profile photo, or null to show the initial
   const [avatarUrl, setAvatarUrl] = useState(null);
-  // The "bookings open soon" popup: null when closed, otherwise { trek } (trek may be null)
+  // The booking form popup: null when closed, otherwise { trek } (trek may be null)
   const [booking, setBooking] = useState(null);
 
   useEffect(() => {
@@ -202,14 +202,7 @@ export default function Dashboard({ onLogout }) {
       </main>
 
       {booking && (
-        <BookingSoon
-          trek={booking.trek}
-          onClose={() => setBooking(null)}
-          onBrowse={() => {
-            setBooking(null);
-            openSection("treks");
-          }}
-        />
+        <BookingForm trek={booking.trek} onClose={() => setBooking(null)} />
       )}
     </div>
   );
@@ -379,64 +372,6 @@ function DetailView({ item, backLabel, onBack, onBook }) {
         />
       )}
     </article>
-  );
-}
-
-// Online booking isn't built yet - this popup says so instead of a dead button
-function BookingSoon({ trek, onClose, onBrowse }) {
-  useEffect(() => {
-    const closeOnEscape = (e) => e.key === "Escape" && onClose();
-    window.addEventListener("keydown", closeOnEscape);
-    return () => window.removeEventListener("keydown", closeOnEscape);
-  }, [onClose]);
-
-  return (
-    <div className="modal-backdrop" onClick={onClose}>
-      <div
-        className="modal"
-        role="dialog"
-        aria-modal="true"
-        aria-labelledby="booking-title"
-        onClick={(e) => e.stopPropagation()}
-      >
-        <button
-          type="button"
-          className="modal-close"
-          aria-label="Close"
-          onClick={onClose}
-          autoFocus
-        >
-          <FiX />
-        </button>
-        <span className="modal-icon" aria-hidden="true">
-          🏔️
-        </span>
-        <h2 id="booking-title">Bookings open soon</h2>
-        <p>
-          {trek ? (
-            <>
-              We&apos;re getting online booking ready for{" "}
-              <strong>{trek}</strong>.
-            </>
-          ) : (
-            <>We&apos;re getting online trek booking ready.</>
-          )}{" "}
-          Until then, explore the routes, best seasons and trekking tips so
-          you&apos;re ready to go.
-        </p>
-        <div className="modal-actions">
-          {trek ? (
-            <button type="button" onClick={onClose}>
-              Got it
-            </button>
-          ) : (
-            <button type="button" onClick={onBrowse}>
-              Browse treks
-            </button>
-          )}
-        </div>
-      </div>
-    </div>
   );
 }
 
