@@ -77,6 +77,8 @@ export default function Signup({ onSuccess, onGoToLogin }) {
           name="phone"
           type="tel"
           placeholder="Phone (optional)"
+          pattern="\+?[0-9]{7,15}"
+          title="7 to 15 digits, no spaces, with an optional + at the start"
           value={form.phone}
           onChange={handleChange}
         />

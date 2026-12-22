@@ -119,6 +119,7 @@ export default function Profile({ user, avatarUrl, onUserChange, onAvatarChange 
     try {
       const saved = await updateProfileDetails({
         ...form,
+        phone: details.phoneLocked ? "" : form.phone, // a locked phone is never sent back
         dateOfBirth: form.dateOfBirth || null, // empty date box = no date
       });
       setDetails(saved);

@@ -1333,6 +1333,7 @@
   }
 }
 .modal {
+  box-sizing: border-box; /* count the padding in the height limit */
   max-height: 90vh;
   overflow-y: auto;
 }
