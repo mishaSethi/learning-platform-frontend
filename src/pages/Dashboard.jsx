@@ -162,10 +162,6 @@ export default function Dashboard({ onLogout }) {
           <span>Log out</span>
         </button>
       </aside>
-      {/* onOpenTrek= */}
-      {(name) =>
-        openDetail(trekDetail(POPULAR_TREKS.find((t) => t.name === name)))
-      }
       <main className="dashboard-content" key={detail ? detail.title : section}>
         {detail ? (
           <DetailView
@@ -173,6 +169,9 @@ export default function Dashboard({ onLogout }) {
             backLabel={sectionLabel}
             onBack={() => openDetail(null)}
             onBook={openBooking}
+            onOpenTrek={(name) =>
+              openDetail(trekDetail(POPULAR_TREKS.find((t) => t.name === name)))
+            }
           />
         ) : (
           <>
@@ -298,18 +297,6 @@ function DetailView({ item, backLabel, onBack, onBook, onOpenTrek }) {
         {item.kicker && <span className="detail-kicker">{item.kicker}</span>}
         <h1>{item.title}</h1>
         {item.subtitle && <p>{item.subtitle}</p>}
-        {item.relatedTrek && (
-          <section className="detail-book">
-            <div>
-              <h2>Walk in their</h2>
-              <p>Follow the {item.relatedTrek} trail today</p>
-            </div>
-            <button type="button" onClick={() => onOpenTrek(item.relatedTrek)}>
-              {" "}
-              See the {item.relatedTrek} trek
-            </button>
-          </section>
-        )}
         {item.bookable && (
           <button
             type="button"
@@ -367,6 +354,18 @@ function DetailView({ item, backLabel, onBack, onBook, onOpenTrek }) {
               <li key={point}>{point}</li>
             ))}
           </ul>
+        </section>
+      )}
+
+      {item.relatedTrek && (
+        <section className="detail-book">
+          <div>
+            <h2>Walk in their footsteps</h2>
+            <p>Follow the {item.relatedTrek} trail today.</p>
+          </div>
+          <button type="button" onClick={() => onOpenTrek(item.relatedTrek)}>
+            See the {item.relatedTrek} trek
+          </button>
         </section>
       )}
 
