@@ -15,6 +15,7 @@ import {
   FiMapPin,
   FiTrendingUp,
   FiUser,
+  FiUsers,
 } from "react-icons/fi";
 import { getAvatarUrl, getMe } from "../api";
 import logoMark from "../assets/logo-mark.png";
@@ -28,6 +29,7 @@ import {
   POPULAR_TREKS,
   QUICK_FACTS,
   TREKKING_TIPS,
+  FAMOUS_TREKKERS,
 } from "../data/mountains";
 import {
   PEAK_PHOTOS,
@@ -46,6 +48,7 @@ const SECTIONS = [
   { id: "peaks", label: "Highest Peaks", icon: FiTrendingUp },
   { id: "treks", label: "Popular Treks", icon: FiMap },
   { id: "climbers", label: "Legendary Climbers", icon: FiAward },
+  { id: "trekkers", label: "Famous Trekkers", icon: FiUsers },
   { id: "quiz", label: "Himalaya Quiz", icon: FiHelpCircle },
   { id: "tips", label: "Trekking Tips", icon: FiCompass },
   { id: "profile", label: "My Profile", icon: FiUser },
@@ -159,7 +162,10 @@ export default function Dashboard({ onLogout }) {
           <span>Log out</span>
         </button>
       </aside>
-
+      {/* onOpenTrek= */}
+      {(name) =>
+        openDetail(trekDetail(POPULAR_TREKS.find((t) => t.name === name)))
+      }
       <main className="dashboard-content" key={detail ? detail.title : section}>
         {detail ? (
           <DetailView
@@ -187,6 +193,7 @@ export default function Dashboard({ onLogout }) {
               />
             )}
             {section === "climbers" && <Climbers onOpen={openDetail} />}
+            {section === "trekkers" && <Trekkers onOpen={openDetail} />}
             {section === "quiz" && <Quiz />}
             {section === "tips" && <Tips />}
             {section === "profile" && (
@@ -200,7 +207,6 @@ export default function Dashboard({ onLogout }) {
           </>
         )}
       </main>
-
       {booking && (
         <BookingForm trek={booking.trek} onClose={() => setBooking(null)} />
       )}
@@ -271,7 +277,7 @@ function InfoCard({
 }
 
 // item: { kicker, title, subtitle, photo, bookable, stats: [{label, value}], paragraphs: [], highlights: [] }
-function DetailView({ item, backLabel, onBack, onBook }) {
+function DetailView({ item, backLabel, onBack, onBook, onOpenTrek }) {
   // Which gallery photo is open full screen, or null when the viewer is closed
   const [viewerIndex, setViewerIndex] = useState(null);
 
@@ -292,6 +298,18 @@ function DetailView({ item, backLabel, onBack, onBook }) {
         {item.kicker && <span className="detail-kicker">{item.kicker}</span>}
         <h1>{item.title}</h1>
         {item.subtitle && <p>{item.subtitle}</p>}
+        {item.relatedTrek && (
+          <section className="detail-book">
+            <div>
+              <h2>Walk in their</h2>
+              <p>Follow the {item.relatedTrek} trail today</p>
+            </div>
+            <button type="button" onClick={() => onOpenTrek(item.relatedTrek)}>
+              {" "}
+              See the {item.relatedTrek} trek
+            </button>
+          </section>
+        )}
         {item.bookable && (
           <button
             type="button"
@@ -737,6 +755,41 @@ function Climbers({ onOpen }) {
   );
 }
 
+function Trekkers({ onOpen }) {
+  return (
+    <>
+      <SectionHeader
+        title="Famous Trekkers"
+        intro="Explorers who first walked the trails we trek today. Tap a card to read their story and see their trek."
+      />
+      <div className="card-grid">
+        {FAMOUS_TREKKERS.map((person) => (
+          <InfoCard
+            key={person.name}
+            badge={person.year}
+            title={person.name}
+            subtitle={`${person.country} . ${person.trek}`}
+            text={person.knownFor}
+            onClick={() =>
+              onOpen({
+                kicker: "Famous Trekker",
+                title: person.name,
+                subtitle: person.knownFor,
+                relatedTrek: person.trek,
+                stats: [
+                  { label: "Country", value: person.country },
+                  { label: "Year", value: person.year },
+                  { label: "Famous trek", value: person.trek },
+                ],
+                paragraphs: person.paragraphs,
+              })
+            }
+          />
+        ))}
+      </div>
+    </>
+  );
+}
 function Tips() {
   return (
     <>

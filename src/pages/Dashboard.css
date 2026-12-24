@@ -561,7 +561,8 @@
 
 /* ---------- Detailed view (opened card) ---------- */
 .detail {
-  max-width: 860px;
+  /* Fill the space next to the sidebar */
+  width: 100%;
 }
 
 .back-button {
@@ -686,6 +687,7 @@
 
 .detail-body p {
   margin: 0 0 18px;
+  max-width: 1100px; /* very long lines are hard to read */
 }
 
 .detail-highlights {
